@@ -1,0 +1,5 @@
+<div class="roll-panel">
+  <p [class.win]="isWin" [class.loss]="!isWin">
+    Status: <strong>{{ isWin ? 'Win' : 'Loss' }}</strong></p>
+  <button (click)="onRollClick()">Roll</button>
+</div>

@@ -1,0 +1,35 @@
+
+.roll-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #4CAF50; 
+  padding: 20px;
+  border-radius: 12px;
+  gap: 15px;
+  color: white;
+  min-width: 200px;
+
+  .win {
+  color: rgb(47, 0, 157);
+  font-weight: bold;
+}
+}
+
+button{
+    padding: 10px 20px;
+    background-color: #1d611f; 
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+
+    &:hover{
+        background-color: rgb(112, 107, 22);
+    }
+    &:active{
+       background-color: #1d611f; 
+    }
+}

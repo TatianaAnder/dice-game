@@ -1,12 +1,31 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component, OnInit } from "@angular/core";
+import { HistoryPipe } from "./history-pipe";
+import { RollPanel } from "./roll-panel/roll-panel";
+
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  standalone: true,
+  imports: [HistoryPipe, RollPanel],
   templateUrl: './app.html',
-  styleUrl: './app.scss'
+  styleUrls: ['./app.scss']
 })
 export class App {
-  protected readonly title = signal('Dice');
+  
+  currentRoll: number[] = [0, 0];
+  history: number[][] = [];
+  isWin: boolean = false;
+
+  ngOnInit(): void {
+    this.rollDice(); 
+  }
+
+  rollDice(){
+    const dice1: number = Math.floor((Math.random() * 6) + 1);
+    const dice2: number = Math.floor((Math.random() * 6) + 1);
+
+    this.currentRoll = [dice1, dice2];
+    this.history = [...this.history, [dice1, dice2]];
+    this.isWin = (dice1 + dice2 === 7);
+  }
 }
