@@ -1,4 +1,4 @@
-import { Component, OnInit } from "@angular/core";
+import { Component, ChangeDetectionStrategy } from "@angular/core";
 import { HistoryPipe } from "./history-pipe";
 import { RollPanel } from "./roll-panel/roll-panel";
 
@@ -8,7 +8,8 @@ import { RollPanel } from "./roll-panel/roll-panel";
   standalone: true,
   imports: [HistoryPipe, RollPanel],
   templateUrl: './app.html',
-  styleUrls: ['./app.scss']
+  styleUrls: ['./app.scss'],
+  changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class App {
   
