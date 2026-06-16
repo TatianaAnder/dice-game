@@ -1,59 +1,46 @@
-# Dice
+# Dice Game 🎲
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.0.3.
+An interactive two-player dice game built with Angular and TypeScript.
 
-## Development server
+---
 
-To start a local development server, run:
+## About
+
+A fun browser-based dice game where two players take turns rolling dice to accumulate points. The first player to reach the winning score wins the round. Built as a TypeScript/Angular practice project to explore component architecture, game state management, and SCSS styling.
+
+## How to Play
+
+1. Click **Roll Dice** to roll — your score accumulates each turn
+2. Click **Hold** to bank your current score and pass to the next player
+3. If you roll a **1**, you lose your turn score and it passes automatically
+4. First player to reach **100 points** wins!
+
+## Technologies
+
+- Angular (v21)
+- TypeScript
+- SCSS
+- Angular CLI
+
+## Getting Started
 
 ```bash
+git clone https://github.com/TatianaAnder/dice-game.git
+cd dice-game
+npm install
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Then open [http://localhost:4200](http://localhost:4200) in your browser.
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
+## Build
 
 ```bash
 ng build
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+Build output will be in the `dist/` directory.
 
-## Running unit tests
+---
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+*Built by [Tatiana Kononenko Anderson](https://github.com/TatianaAnder)*
